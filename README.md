@@ -37,7 +37,7 @@ The project is designed to explore backend development, database integration, an
 | POST | `/api/users/register` | Register a new user |
 | POST | `/api/users/login` | Verify login credentials |
 
-### Example Registration Request
+## Example Registration Request
 
 ```json
 {
@@ -73,4 +73,34 @@ cd SecureAuth
 3. Run the application:
 
 ```bash
-./m
+./mvnw spring-boot:run
+```
+
+On Windows, use:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+The application runs locally at:
+
+`http://localhost:8080`
+
+## Running Tests
+
+Run the automated tests with:
+
+```powershell
+.\mvnw.cmd test
+```
+
+## Current Development Status
+
+SecureAuth is an ongoing project. Current functionality includes user registration, BCrypt password hashing, and login credential verification.
+
+Future improvements include:
+
+- Session-based or token-based authentication
+- Input validation and stronger error handling
+- Authorization for protected endpoints
+- Additional security and API integration tests
